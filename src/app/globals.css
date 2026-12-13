@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  --color-bg: #0b0f17;
+  --color-surface: #131926;
+  --color-surface-alt: #0f1420;
+  --color-surface-hover: #1a2234;
+  --color-border: #222b3c;
+  --color-primary: #38bdf8;
+  --color-danger: #f43f5e;
+  --color-text: #f1f5f9;
+  --color-text-muted: #94a3b8;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  overflow-x: hidden;
+}
+
+.vapor-surface {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+}
+
+.vapor-capsule {
+  background-color: var(--color-surface-alt);
+}
+
+.vapor-card:hover .vapor-card-title {
+  color: var(--color-primary);
+}
