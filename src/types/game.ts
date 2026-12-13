@@ -4,7 +4,7 @@ export interface Game {
   genre: "RPG" | "Action" | "Racing" | "Strategy";
   rating: number;
   releaseYear: number;
-  emoji: string;
+  emoji?: string;
   description?: string;
   tags: string[];
 }
