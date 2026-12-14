@@ -5,7 +5,7 @@ A modern, responsive frontend digital game recommendation library built with **N
 ## Live Demo
 
 - **Vercel Deployment:** [https://vapor-game-catalog.vercel.app](https://vapor-game-catalog.vercel.app)
-- **GitHub Repository:** [https://github.com/EnderYsuf/vapor-exam-project.git](https://github.com/EnderYsuf/vapor-exam-project.git)
+- **GitHub Repository:** [https://github.com/EnderYsuf/vapor-game-catalog.git](https://github.com/EnderYsuf/vapor-game-catalog.git)
 
 ## Purpose
 
